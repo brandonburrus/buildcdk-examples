@@ -1,0 +1,22 @@
+{
+  "name": "my-cdk-project",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "vitest run",
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.215.0",
+    "constructs": "^10.0.0",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitest/coverage-v8": "^4.0.15",
+    "aws-cdk": "2.1033.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.15"
+  }
+}
